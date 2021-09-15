@@ -1,0 +1,1 @@
+![Gambar](Screenshot_2021_0912_190710)lcome to the mthtrib wiki![Youtube](https://youtube.com/channel/UCTYn4VGeYgZA0sfd-6A6YBA)
